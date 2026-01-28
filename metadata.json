@@ -1,0 +1,7 @@
+{
+  "name": "Temple",
+  "description": "Church management platform featuring secure Facial Recognition and FaceID biometric attendance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
